@@ -1,0 +1,6 @@
+{
+  "name": "TeamPulse",
+  "description": "Real-time team availability tracker and capacity overview dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
